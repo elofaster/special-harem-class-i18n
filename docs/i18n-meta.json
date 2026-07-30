@@ -1,0 +1,51 @@
+{
+  "en": {
+    "author": "Original",
+    "file": null,
+    "note": "base game language"
+  },
+  "ru": {
+    "author": "Claude Opus 4.8",
+    "file": "ru.json"
+  },
+  "uk": {
+    "author": "Claude Opus 4.8",
+    "file": "uk.json"
+  },
+  "de": {
+    "author": "Claude Opus 4.8",
+    "file": "de.json"
+  },
+  "fr": {
+    "author": "Claude Opus 4.8",
+    "file": "fr.json"
+  },
+  "pl": {
+    "author": "Claude Opus 4.8",
+    "file": "pl.json"
+  },
+  "zh": {
+    "author": "Claude Opus 4.8",
+    "file": "zh.json"
+  },
+  "es": {
+    "author": "Claude Opus 4.8",
+    "file": "es.json"
+  },
+  "tr": {
+    "author": "Claude Opus 4.8",
+    "file": "tr.json"
+  },
+  "ja": {
+    "author": "Claude Opus 4.8",
+    "file": "ja.json"
+  },
+  "ko": {
+    "author": "Claude Opus 4.8",
+    "file": "ko.json"
+  },
+  "pt": {
+    "author": "Claude Opus 4.8",
+    "file": "pt.json"
+  }
+}
