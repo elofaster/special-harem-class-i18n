@@ -17,13 +17,13 @@
 
 <br>
 
-[![Release](https://img.shields.io/badge/RELEASE-v0.1.0-cb2c4e?style=for-the-badge&labelColor=14281c)](https://github.com/elofaster/special-harem-class-i18n/releases/latest)
+[![Release](https://img.shields.io/badge/RELEASE-v0.2.0-cb2c4e?style=for-the-badge&labelColor=14281c)](https://github.com/elofaster/special-harem-class-i18n/releases/latest)
 ![Game](https://img.shields.io/badge/SPECIAL%20HAREM%20CLASS-v0.4.6--part2c-2e6b46?style=for-the-badge&labelColor=14281c)
 [![Engine](https://img.shields.io/badge/ENGINE-REN%27PY-8a8f98?style=for-the-badge&labelColor=14281c)](https://www.renpy.org)
 
-Der Mod übersetzt **Special Harem Class** in 11 Sprachen. Eine Sprache wird per Installer
-aus dem Archiv gesetzt — `INSTALL_GERMAN.bat` und ebenso für die anderen; das Original bringt
-`INSTALL_ENGLISH.bat` jederzeit zurück. Das Spiel selbst ist nicht enthalten.
+Der Mod übersetzt **Special Harem Class** in 11 Sprachen. Die Sprache wird direkt im Spiel
+gewählt — auf einem eigenen Bildschirm mit Flaggen-Kacheln; sie wirkt sofort und lässt sich
+jederzeit ändern. Das Spiel selbst ist nicht enthalten.
 
 <a href="https://github.com/elofaster/special-harem-class-i18n/releases/latest"><img src="../assets/btn_download.de.png" width="420" alt="Neueste Version herunterladen"></a>
 
@@ -33,28 +33,27 @@ aus dem Archiv gesetzt — `INSTALL_GERMAN.bat` und ebenso für die anderen; das
 
 <img src="../assets/h_install.de.png" alt="Installation" height="48">
 
-1. Lade `SpecialHaremClass-i18n-v0.1.0.zip` von der [Releases-Seite](https://github.com/elofaster/special-harem-class-i18n/releases/latest) herunter.
+1. Lade `SpecialHaremClass-i18n-v0.2.0.zip` von der [Releases-Seite](https://github.com/elofaster/special-harem-class-i18n/releases/latest) herunter.
 2. Entpacke das Archiv in den Spielordner — dorthin, wo `SpecialHaremClass.exe` liegt.
-3. Starte den Installer deiner Sprache — z. B. `INSTALL_GERMAN.bat` —, warte auf `Done` und starte das Spiel komplett neu.
+3. Starte das Spiel — die Sprachauswahl öffnet sich im Hauptmenü von selbst. Kachel wählen, bestätigen — wirkt sofort.
 
-Benötigt [Python 3](https://www.python.org/downloads/) — beim Setup „Add python.exe to PATH“ ankreuzen. Gebaut für **Special Harem Class v0.4.6-part2c**.
+Es muss nichts weiter installiert werden. Gebaut für **Special Harem Class v0.4.6-part2c**.
 
 So sollte es aussehen:
 
 ```text
 SpecialHaremClass/
 ├─ SpecialHaremClass.exe      ← das Spiel
-├─ INSTALL_GERMAN.bat         ┐
-├─ INSTALL_LANGUAGE.bat       │  aus dem Archiv
-├─ _tools/   _extract/        │
-└─ game/                      ┘
+├─ game/                      ┐
+├─ _extract/                  │  aus dem Archiv
+└─ README.txt                 ┘
 ```
 
 <details>
-<summary>Sprache wechseln oder zurück zu Englisch</summary>
+<summary>Sprache später wechseln</summary>
 <br>
 
-Starte einen anderen `INSTALL_*.bat` — wechseln geht beliebig oft. `INSTALL_ENGLISH.bat` stellt das Original wieder her, `INSTALL_LANGUAGE.bat` öffnet ein Menü mit allen verfügbaren Sprachen.
+Der Button mit der aktuellen Sprache im Hauptmenü (unten links) oder die Taste **L** öffnen denselben Bildschirm. Der Wechsel ist sofort; Englisch ist einfach eine weitere Kachel.
 
 </details>
 
@@ -71,24 +70,24 @@ Alle 11 Sprachen wurden von **Claude Opus 4.8** (Anthropic) übersetzt — volls
 <img src="../assets/h_fix.de.png" alt="Wenn etwas schiefgeht" height="48">
 
 <details>
-<summary>Der Installer meldet FAILED oder schließt sich sofort</summary>
+<summary>Die Sprachauswahl erscheint nicht</summary>
 <br>
 
-Python wurde nicht gefunden. Installiere [Python 3](https://www.python.org/downloads/), kreuze „Add python.exe to PATH“ an und starte den Installer erneut.
+Sie öffnet sich im Hauptmenü; später über den Button unten links oder die Taste **L**. Fehlen beide, wurde das Archiv falsch entpackt: der Ordner `game/` aus dem Archiv muss mit dem Spielordner neben `SpecialHaremClass.exe` verschmelzen.
 
 </details>
 <details>
 <summary>Der Spieltext ist immer noch Englisch</summary>
 <br>
 
-Das Spiel war während der Installation geöffnet. Schließe es vollständig, führe den Installer erneut aus und starte erst dann das Spiel.
+Prüfe, dass der Archivinhalt im Spielordner gelandet ist (`game/` und `_extract/` neben der exe), und starte das Spiel neu.
 
 </details>
 <details>
 <summary>Kästchen statt Japanisch oder Koreanisch</summary>
 <br>
 
-Das Archiv wurde in den falschen Ordner entpackt. Prüfe, dass `_tools/` und `game/` neben `SpecialHaremClass.exe` liegen, und starte den Installer erneut.
+Die mitgelieferten Schriften sind nicht in `game/` gelandet. Entpacke das Archiv erneut — in den Spielordner, nicht daneben.
 
 </details>
 <details>
@@ -103,7 +102,7 @@ Die Übersetzung zielt auf v0.4.6-part2c. Nach einem Spiel-Update den Installer 
 
 <img src="../assets/h_translators.de.png" alt="Für Übersetzer" height="48">
 
-Die Übersetzungszeilen sind einfache JSON-Dateien in [`mod/_extract/strings/`](../../mod/_extract/strings): Schlüssel ist die englische Zeile, Wert die Übersetzung. Nach einer Änderung deinen `INSTALL_*.bat` erneut ausführen — die Korrektur landet im Spiel.
+Die Übersetzungszeilen sind einfache JSON-Dateien in [`mod/_extract/strings/`](../../mod/_extract/strings): Schlüssel ist die englische Zeile, Wert die Übersetzung. Nach einer Änderung das Spiel neu starten — die Korrektur wird übernommen.
 
 Pull Requests sind willkommen.
 

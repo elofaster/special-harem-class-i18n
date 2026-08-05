@@ -17,13 +17,13 @@
 
 <br>
 
-[![Release](https://img.shields.io/badge/RELEASE-v0.1.0-cb2c4e?style=for-the-badge&labelColor=14281c)](https://github.com/elofaster/special-harem-class-i18n/releases/latest)
+[![Release](https://img.shields.io/badge/RELEASE-v0.2.0-cb2c4e?style=for-the-badge&labelColor=14281c)](https://github.com/elofaster/special-harem-class-i18n/releases/latest)
 ![Game](https://img.shields.io/badge/SPECIAL%20HAREM%20CLASS-v0.4.6--part2c-2e6b46?style=for-the-badge&labelColor=14281c)
 [![Engine](https://img.shields.io/badge/ENGINE-REN%27PY-8a8f98?style=for-the-badge&labelColor=14281c)](https://www.renpy.org)
 
-Мод перекладає **Special Harem Class** 11 мовами. Мова ставиться установником
-з архіву — `INSTALL_UKRAINIAN.bat` і такі самі для інших; оригінал будь-якої миті
-повертає `INSTALL_ENGLISH.bat`. Сама гра до архіву не входить.
+Мод перекладає **Special Harem Class** 11 мовами. Мова обирається просто у грі —
+на окремому екрані з плитками прапорів; застосовується миттєво, змінювати можна будь-коли.
+Сама гра до архіву не входить.
 
 <a href="https://github.com/elofaster/special-harem-class-i18n/releases/latest"><img src="../assets/btn_download.uk.png" width="420" alt="Завантажити останній реліз"></a>
 
@@ -33,28 +33,27 @@
 
 <img src="../assets/h_install.uk.png" alt="Встановлення" height="48">
 
-1. Завантажте `SpecialHaremClass-i18n-v0.1.0.zip` зі [сторінки релізів](https://github.com/elofaster/special-harem-class-i18n/releases/latest).
+1. Завантажте `SpecialHaremClass-i18n-v0.2.0.zip` зі [сторінки релізів](https://github.com/elofaster/special-harem-class-i18n/releases/latest).
 2. Розпакуйте архів у теку гри — туди, де лежить `SpecialHaremClass.exe`.
-3. Запустіть батник своєї мови — наприклад `INSTALL_UKRAINIAN.bat`, — дочекайтеся `Done` і повністю перезапустіть гру.
+3. Запустіть гру — на головному меню сам відкриється вибір мови. Оберіть плитку, підтвердіть — застосується одразу.
 
-Потрібен установлений [Python 3](https://www.python.org/downloads/) — під час інсталяції позначте «Add python.exe to PATH». Зібрано під **Special Harem Class v0.4.6-part2c**.
+Нічого додатково встановлювати не потрібно. Зібрано під **Special Harem Class v0.4.6-part2c**.
 
 Має вийти так:
 
 ```text
 SpecialHaremClass/
 ├─ SpecialHaremClass.exe      ← гра
-├─ INSTALL_UKRAINIAN.bat      ┐
-├─ INSTALL_LANGUAGE.bat       │  з архіву
-├─ _tools/   _extract/        │
-└─ game/                      ┘
+├─ game/                      ┐
+├─ _extract/                  │  з архіву
+└─ README.txt                 ┘
 ```
 
 <details>
-<summary>Змінити мову або повернути англійську</summary>
+<summary>Змінити мову пізніше</summary>
 <br>
 
-Запустіть інший `INSTALL_*.bat` — мову можна міняти скільки завгодно разів. `INSTALL_ENGLISH.bat` повертає оригінал, `INSTALL_LANGUAGE.bat` відкриває меню з усіма доступними мовами.
+Кнопка з поточною мовою в головному меню (ліворуч унизу) або клавіша **L** відкривають той самий екран. Перемикання миттєве; англійська — така сама плитка.
 
 </details>
 
@@ -71,24 +70,24 @@ SpecialHaremClass/
 <img src="../assets/h_fix.uk.png" alt="Якщо щось пішло не так" height="48">
 
 <details>
-<summary>Батник пише FAILED або вікно одразу закривається</summary>
+<summary>Вибір мови не з'явився</summary>
 <br>
 
-Не знайдено Python. Установіть [Python 3](https://www.python.org/downloads/), позначте «Add python.exe to PATH» і запустіть батник ще раз.
+Він відкривається на головному меню; пізніше — кнопка ліворуч унизу або клавіша **L**. Якщо їх немає, архів розпаковано не туди: тека `game/` з архіву має злитися з текою гри поруч із `SpecialHaremClass.exe`.
 
 </details>
 <details>
 <summary>Текст у грі залишився англійським</summary>
 <br>
 
-Гра була відкрита під час установлення. Повністю закрийте її, запустіть батник заново і лише потім гру.
+Перевірте, що вміст архіву ліг у теку гри (`game/` і `_extract/` поруч з exe), і перезапустіть гру.
 
 </details>
 <details>
 <summary>Квадрати замість японської чи корейської</summary>
 <br>
 
-Архів розпаковано не в теку гри. Перевірте, що `_tools/` і `game/` лягли поруч із `SpecialHaremClass.exe`, і запустіть батник знову.
+Шрифти з архіву не потрапили в `game/`. Розпакуйте архів заново — у теку гри, а не поруч із нею.
 
 </details>
 <details>
@@ -103,7 +102,7 @@ SpecialHaremClass/
 
 <img src="../assets/h_translators.uk.png" alt="Перекладачам" height="48">
 
-Рядки перекладу — звичайні JSON у [`mod/_extract/strings/`](../../mod/_extract/strings): ключ — англійський рядок, значення — переклад. Виправили — запустіть свій `INSTALL_*.bat` заново, і правка опиниться у грі.
+Рядки перекладу — звичайні JSON у [`mod/_extract/strings/`](../../mod/_extract/strings): ключ — англійський рядок, значення — переклад. Виправили — перезапустіть гру, і правка підхопиться.
 
 Пул-реквести вітаються.
 

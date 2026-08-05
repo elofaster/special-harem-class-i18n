@@ -17,12 +17,12 @@
 
 <br>
 
-[![Release](https://img.shields.io/badge/RELEASE-v0.1.0-cb2c4e?style=for-the-badge&labelColor=14281c)](https://github.com/elofaster/special-harem-class-i18n/releases/latest)
+[![Release](https://img.shields.io/badge/RELEASE-v0.2.0-cb2c4e?style=for-the-badge&labelColor=14281c)](https://github.com/elofaster/special-harem-class-i18n/releases/latest)
 ![Game](https://img.shields.io/badge/SPECIAL%20HAREM%20CLASS-v0.4.6--part2c-2e6b46?style=for-the-badge&labelColor=14281c)
 [![Engine](https://img.shields.io/badge/ENGINE-REN%27PY-8a8f98?style=for-the-badge&labelColor=14281c)](https://www.renpy.org)
 
-この MOD は **Special Harem Class** を 11 言語に翻訳します。言語はアーカイブ内のインストーラで適用 —
-日本語は `INSTALL_JAPANESE.bat`。`INSTALL_ENGLISH.bat` でいつでも原文に戻せます。ゲーム本体は含まれません。
+この MOD は **Special Harem Class** を 11 言語に翻訳します。言語はゲーム内で直接選択 —
+国旗タイルの専用画面で、即時反映・いつでも変更可能。ゲーム本体は含まれません。
 
 <a href="https://github.com/elofaster/special-harem-class-i18n/releases/latest"><img src="../assets/btn_download.ja.png" width="420" alt="最新リリースをダウンロード"></a>
 
@@ -32,28 +32,27 @@
 
 <img src="../assets/h_install.ja.png" alt="インストール" height="48">
 
-1. [リリースページ](https://github.com/elofaster/special-harem-class-i18n/releases/latest)から `SpecialHaremClass-i18n-v0.1.0.zip` をダウンロード。
+1. [リリースページ](https://github.com/elofaster/special-harem-class-i18n/releases/latest)から `SpecialHaremClass-i18n-v0.2.0.zip` をダウンロード。
 2. アーカイブをゲームフォルダ（`SpecialHaremClass.exe` のある場所）に展開。
-3. 自分の言語のインストーラを実行 — 例: `INSTALL_JAPANESE.bat`。`Done` が出たらゲームを完全に再起動します。
+3. ゲームを起動 — メインメニューで言語選択が自動で開きます。タイルを選んで決定 — 即座に反映されます。
 
-[Python 3](https://www.python.org/downloads/) が必要です — セットアップ時に「Add python.exe to PATH」にチェック。対象: **Special Harem Class v0.4.6-part2c**。
+追加のインストールは一切不要です。対象: **Special Harem Class v0.4.6-part2c**。
 
 こうなっていれば OK:
 
 ```text
 SpecialHaremClass/
 ├─ SpecialHaremClass.exe      ← ゲーム本体
-├─ INSTALL_JAPANESE.bat       ┐
-├─ INSTALL_LANGUAGE.bat       │  アーカイブから
-├─ _tools/   _extract/        │
-└─ game/                      ┘
+├─ game/                      ┐
+├─ _extract/                  │  アーカイブから
+└─ README.txt                 ┘
 ```
 
 <details>
-<summary>言語の切り替え・英語に戻す</summary>
+<summary>あとから言語を変える</summary>
 <br>
 
-別の `INSTALL_*.bat` を実行するだけ — 何度でも切り替えられます。`INSTALL_ENGLISH.bat` は原文を復元し、`INSTALL_LANGUAGE.bat` は利用可能な全言語のメニューを開きます。
+メインメニュー左下の言語ボタン、または **L** キーで同じ画面が開きます。切り替えは即時。英語もただのタイルの一つです。
 
 </details>
 
@@ -70,24 +69,24 @@ SpecialHaremClass/
 <img src="../assets/h_fix.ja.png" alt="うまくいかないときは" height="48">
 
 <details>
-<summary>インストーラが FAILED と出る・すぐ閉じる</summary>
+<summary>言語選択が表示されない</summary>
 <br>
 
-Python が見つかりません。[Python 3](https://www.python.org/downloads/) をインストールし、「Add python.exe to PATH」にチェックを入れてから、もう一度実行してください。
+メインメニューで開きます。以降は左下のボタンか **L** キー。見当たらない場合は展開先が違います: アーカイブの `game/` フォルダを `SpecialHaremClass.exe` の隣のゲームフォルダに統合してください。
 
 </details>
 <details>
 <summary>ゲームの文章が英語のまま</summary>
 <br>
 
-インストール中にゲームが起動していました。完全に終了させ、インストーラを再実行してからゲームを起動してください。
+アーカイブの中身がゲームフォルダに入っているか（`game/` と `_extract/` が exe の隣）確認し、ゲームを再起動してください。
 
 </details>
 <details>
 <summary>日本語や韓国語が四角に化ける</summary>
 <br>
 
-アーカイブの展開先が違います。`_tools/` と `game/` が `SpecialHaremClass.exe` の隣にあるか確認し、インストーラを再実行してください。
+同梱フォントが `game/` に入っていません。アーカイブをゲームフォルダの中へ展開し直してください。
 
 </details>
 <details>
@@ -102,7 +101,7 @@ Python が見つかりません。[Python 3](https://www.python.org/downloads/) 
 
 <img src="../assets/h_translators.ja.png" alt="翻訳者の方へ" height="48">
 
-翻訳データは [`mod/_extract/strings/`](../../mod/_extract/strings) のただの JSON です: キーが英語原文、値が訳文。編集後に自分の `INSTALL_*.bat` を再実行すれば修正がゲームに反映されます。
+翻訳データは [`mod/_extract/strings/`](../../mod/_extract/strings) のただの JSON です: キーが英語原文、値が訳文。編集後にゲームを再起動すれば反映されます。
 
 Pull Request 歓迎です。
 

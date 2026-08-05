@@ -17,12 +17,12 @@
 
 <br>
 
-[![Release](https://img.shields.io/badge/RELEASE-v0.1.0-cb2c4e?style=for-the-badge&labelColor=14281c)](https://github.com/elofaster/special-harem-class-i18n/releases/latest)
+[![Release](https://img.shields.io/badge/RELEASE-v0.2.0-cb2c4e?style=for-the-badge&labelColor=14281c)](https://github.com/elofaster/special-harem-class-i18n/releases/latest)
 ![Game](https://img.shields.io/badge/SPECIAL%20HAREM%20CLASS-v0.4.6--part2c-2e6b46?style=for-the-badge&labelColor=14281c)
 [![Engine](https://img.shields.io/badge/ENGINE-REN%27PY-8a8f98?style=for-the-badge&labelColor=14281c)](https://www.renpy.org)
 
-本模组将 **Special Harem Class** 翻译成 11 种语言。语言由压缩包里的安装器写入 —
-中文对应 `INSTALL_CHINESE.bat`；随时可用 `INSTALL_ENGLISH.bat` 恢复原文。游戏本体不包含在内。
+本模组将 **Special Harem Class** 翻译成 11 种语言。语言直接在游戏里选择——
+独立的旗帜方块界面；立即生效，随时可换。游戏本体不包含在内。
 
 <a href="https://github.com/elofaster/special-harem-class-i18n/releases/latest"><img src="../assets/btn_download.zh.png" width="420" alt="下载最新版本"></a>
 
@@ -32,28 +32,27 @@
 
 <img src="../assets/h_install.zh.png" alt="安装" height="48">
 
-1. 从[发布页](https://github.com/elofaster/special-harem-class-i18n/releases/latest)下载 `SpecialHaremClass-i18n-v0.1.0.zip`。
+1. 从[发布页](https://github.com/elofaster/special-harem-class-i18n/releases/latest)下载 `SpecialHaremClass-i18n-v0.2.0.zip`。
 2. 把压缩包解压到游戏目录——`SpecialHaremClass.exe` 所在的位置。
-3. 运行你的语言安装器——例如 `INSTALL_CHINESE.bat`——等待出现 `Done`，然后完全重启游戏。
+3. 启动游戏——主菜单会自动弹出语言选择。点方块、确认——立即生效。
 
-需要安装 [Python 3](https://www.python.org/downloads/)——安装时勾选 “Add python.exe to PATH”。适配 **Special Harem Class v0.4.6-part2c**。
+无需安装任何额外软件。适配 **Special Harem Class v0.4.6-part2c**。
 
 解压后应该是这样：
 
 ```text
 SpecialHaremClass/
 ├─ SpecialHaremClass.exe      ← 游戏本体
-├─ INSTALL_CHINESE.bat        ┐
-├─ INSTALL_LANGUAGE.bat       │  来自压缩包
-├─ _tools/   _extract/        │
-└─ game/                      ┘
+├─ game/                      ┐
+├─ _extract/                  │  来自压缩包
+└─ README.txt                 ┘
 ```
 
 <details>
-<summary>切换语言或恢复英文</summary>
+<summary>之后如何换语言</summary>
 <br>
 
-运行另一个 `INSTALL_*.bat` 即可——想换多少次都行。`INSTALL_ENGLISH.bat` 恢复原版，`INSTALL_LANGUAGE.bat` 打开包含全部可用语言的菜单。
+主菜单左下角的当前语言按钮或 **L** 键都会打开同一界面。切换是即时的；英文也只是其中一个方块。
 
 </details>
 
@@ -70,24 +69,24 @@ SpecialHaremClass/
 <img src="../assets/h_fix.zh.png" alt="遇到问题时" height="48">
 
 <details>
-<summary>安装器显示 FAILED 或窗口立即关闭</summary>
+<summary>语言选择没有出现</summary>
 <br>
 
-未找到 Python。安装 [Python 3](https://www.python.org/downloads/)，安装时勾选 “Add python.exe to PATH”，然后重新运行安装器。
+它会在主菜单弹出；之后用左下角按钮或 **L** 键。如果都没有，说明压缩包解压错了位置：压缩包里的 `game/` 文件夹必须与 `SpecialHaremClass.exe` 旁的游戏目录合并。
 
 </details>
 <details>
 <summary>游戏文字仍是英文</summary>
 <br>
 
-安装时游戏处于打开状态。彻底关闭游戏，重新运行安装器，然后再启动游戏。
+确认压缩包内容已进入游戏目录（`game/` 和 `_extract/` 与 exe 同级），然后重启游戏。
 
 </details>
 <details>
 <summary>日文或韩文显示为方块</summary>
 <br>
 
-压缩包解压位置不对。确认 `_tools/` 和 `game/` 与 `SpecialHaremClass.exe` 同级，然后重新运行安装器。
+随附字体没有进入 `game/`。重新解压——解到游戏目录里，而不是旁边。
 
 </details>
 <details>
@@ -102,7 +101,7 @@ SpecialHaremClass/
 
 <img src="../assets/h_translators.zh.png" alt="致翻译者" height="48">
 
-翻译文本是 [`mod/_extract/strings/`](../../mod/_extract/strings) 里的纯 JSON：键为英文原文，值为译文。修改后重新运行你的 `INSTALL_*.bat`，改动即进入游戏。
+翻译文本是 [`mod/_extract/strings/`](../../mod/_extract/strings) 里的纯 JSON：键为英文原文，值为译文。修改后重启游戏即可生效。
 
 欢迎提交 Pull Request。
 

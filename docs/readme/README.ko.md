@@ -17,12 +17,13 @@
 
 <br>
 
-[![Release](https://img.shields.io/badge/RELEASE-v0.1.0-cb2c4e?style=for-the-badge&labelColor=14281c)](https://github.com/elofaster/special-harem-class-i18n/releases/latest)
+[![Release](https://img.shields.io/badge/RELEASE-v0.2.0-cb2c4e?style=for-the-badge&labelColor=14281c)](https://github.com/elofaster/special-harem-class-i18n/releases/latest)
 ![Game](https://img.shields.io/badge/SPECIAL%20HAREM%20CLASS-v0.4.6--part2c-2e6b46?style=for-the-badge&labelColor=14281c)
 [![Engine](https://img.shields.io/badge/ENGINE-REN%27PY-8a8f98?style=for-the-badge&labelColor=14281c)](https://www.renpy.org)
 
-이 모드는 **Special Harem Class** 를 11개 언어로 번역합니다. 언어는 압축 파일의 설치기로 적용 —
-한국어는 `INSTALL_KOREAN.bat`. `INSTALL_ENGLISH.bat` 로 언제든 원문으로 되돌릴 수 있습니다. 게임 본체는 포함되지 않습니다.
+이 모드는 **Special Harem Class** 를 11개 언어로 번역합니다. 언어는 게임 안에서 바로 선택 —
+국기 타일이 있는 전용 화면에서 고르며, 즉시 적용되고 언제든 바꿀 수 있습니다.
+게임 본체는 포함되지 않습니다.
 
 <a href="https://github.com/elofaster/special-harem-class-i18n/releases/latest"><img src="../assets/btn_download.ko.png" width="420" alt="최신 릴리스 다운로드"></a>
 
@@ -32,28 +33,27 @@
 
 <img src="../assets/h_install.ko.png" alt="설치" height="48">
 
-1. [릴리스 페이지](https://github.com/elofaster/special-harem-class-i18n/releases/latest)에서 `SpecialHaremClass-i18n-v0.1.0.zip` 을 받습니다.
+1. [릴리스 페이지](https://github.com/elofaster/special-harem-class-i18n/releases/latest)에서 `SpecialHaremClass-i18n-v0.2.0.zip` 을 받습니다.
 2. 압축을 게임 폴더에, `SpecialHaremClass.exe` 가 있는 곳에 풉니다.
-3. 자기 언어의 설치기를 실행합니다 — 예: `INSTALL_KOREAN.bat`. `Done` 이 뜨면 게임을 완전히 재시작하세요.
+3. 게임을 실행합니다 — 메인 메뉴에서 언어 선택이 저절로 열립니다. 타일을 고르고 확인 — 즉시 적용됩니다.
 
-[Python 3](https://www.python.org/downloads/) 이 필요합니다 — 설치 시 “Add python.exe to PATH” 를 체크하세요. 대상: **Special Harem Class v0.4.6-part2c**.
+추가로 설치할 것은 없습니다. 대상: **Special Harem Class v0.4.6-part2c**.
 
 이렇게 되어 있으면 됩니다:
 
 ```text
 SpecialHaremClass/
 ├─ SpecialHaremClass.exe      ← 게임 본체
-├─ INSTALL_KOREAN.bat         ┐
-├─ INSTALL_LANGUAGE.bat       │  압축 파일에서
-├─ _tools/   _extract/        │
-└─ game/                      ┘
+├─ game/                      ┐
+├─ _extract/                  │  압축 파일에서
+└─ README.txt                 ┘
 ```
 
 <details>
-<summary>언어 바꾸기 · 영어로 되돌리기</summary>
+<summary>나중에 언어 바꾸기</summary>
 <br>
 
-다른 `INSTALL_*.bat` 을 실행하면 됩니다 — 몇 번이든 바꿀 수 있습니다. `INSTALL_ENGLISH.bat` 은 원문을 복원하고, `INSTALL_LANGUAGE.bat` 은 사용 가능한 모든 언어의 메뉴를 엽니다.
+메인 메뉴 왼쪽 아래의 현재 언어 버튼 또는 **L** 키가 같은 화면을 엽니다. 전환은 즉시이며, 영어도 그냥 타일 중 하나입니다.
 
 </details>
 
@@ -70,24 +70,24 @@ SpecialHaremClass/
 <img src="../assets/h_fix.ko.png" alt="문제가 생겼다면" height="48">
 
 <details>
-<summary>설치기가 FAILED 라고 하거나 창이 바로 닫혀요</summary>
+<summary>언어 선택이 안 나와요</summary>
 <br>
 
-Python 을 찾지 못했습니다. [Python 3](https://www.python.org/downloads/) 을 설치하고 “Add python.exe to PATH” 를 체크한 뒤 설치기를 다시 실행하세요.
+메인 메뉴에서 열립니다. 이후엔 왼쪽 아래 버튼이나 **L** 키. 없다면 압축을 엉뚱한 곳에 푼 것입니다: 압축 파일의 `game/` 폴더가 `SpecialHaremClass.exe` 옆 게임 폴더와 합쳐져야 합니다.
 
 </details>
 <details>
 <summary>게임 텍스트가 여전히 영어예요</summary>
 <br>
 
-설치 중에 게임이 켜져 있었습니다. 게임을 완전히 종료하고 설치기를 다시 실행한 다음 게임을 켜세요.
+압축 내용이 게임 폴더에 들어갔는지(`game/` 와 `_extract/` 가 exe 옆) 확인하고 게임을 재시작하세요.
 
 </details>
 <details>
 <summary>일본어·한국어가 네모로 나와요</summary>
 <br>
 
-압축을 엉뚱한 폴더에 풀었습니다. `_tools/` 와 `game/` 가 `SpecialHaremClass.exe` 옆에 있는지 확인하고 설치기를 다시 실행하세요.
+동봉 폰트가 `game/` 에 들어가지 않았습니다. 압축을 게임 폴더 안으로 다시 푸세요.
 
 </details>
 <details>
@@ -102,7 +102,7 @@ Python 을 찾지 못했습니다. [Python 3](https://www.python.org/downloads/)
 
 <img src="../assets/h_translators.ko.png" alt="번역자를 위해" height="48">
 
-번역 문자열은 [`mod/_extract/strings/`](../../mod/_extract/strings) 의 순수 JSON 입니다: 키는 영어 원문, 값은 번역. 수정 후 자기 `INSTALL_*.bat` 을 다시 실행하면 게임에 반영됩니다.
+번역 문자열은 [`mod/_extract/strings/`](../../mod/_extract/strings) 의 순수 JSON 입니다: 키는 영어 원문, 값은 번역. 수정 후 게임을 재시작하면 반영됩니다.
 
 Pull Request 환영합니다.
 

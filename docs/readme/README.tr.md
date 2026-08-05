@@ -17,13 +17,13 @@
 
 <br>
 
-[![Release](https://img.shields.io/badge/RELEASE-v0.1.0-cb2c4e?style=for-the-badge&labelColor=14281c)](https://github.com/elofaster/special-harem-class-i18n/releases/latest)
+[![Release](https://img.shields.io/badge/RELEASE-v0.2.0-cb2c4e?style=for-the-badge&labelColor=14281c)](https://github.com/elofaster/special-harem-class-i18n/releases/latest)
 ![Game](https://img.shields.io/badge/SPECIAL%20HAREM%20CLASS-v0.4.6--part2c-2e6b46?style=for-the-badge&labelColor=14281c)
 [![Engine](https://img.shields.io/badge/ENGINE-REN%27PY-8a8f98?style=for-the-badge&labelColor=14281c)](https://www.renpy.org)
 
-Mod, **Special Harem Class** oyununu 11 dile çevirir. Dil, arşivdeki kurucuyla uygulanır —
-`INSTALL_TURKISH.bat` ve diğerleri için benzerleri; `INSTALL_ENGLISH.bat` istediğiniz an
-orijinali geri getirir. Oyunun kendisi arşive dahil değildir.
+Mod, **Special Harem Class** oyununu 11 dile çevirir. Dil doğrudan oyunun içinde seçilir —
+bayrak kutucuklu ayrı bir ekranda; anında uygulanır, istediğiniz an değiştirilir.
+Oyunun kendisi arşive dahil değildir.
 
 <a href="https://github.com/elofaster/special-harem-class-i18n/releases/latest"><img src="../assets/btn_download.tr.png" width="420" alt="Son sürümü indir"></a>
 
@@ -33,28 +33,27 @@ orijinali geri getirir. Oyunun kendisi arşive dahil değildir.
 
 <img src="../assets/h_install.tr.png" alt="Kurulum" height="48">
 
-1. [Sürümler sayfasından](https://github.com/elofaster/special-harem-class-i18n/releases/latest) `SpecialHaremClass-i18n-v0.1.0.zip` dosyasını indirin.
+1. [Sürümler sayfasından](https://github.com/elofaster/special-harem-class-i18n/releases/latest) `SpecialHaremClass-i18n-v0.2.0.zip` dosyasını indirin.
 2. Arşivi oyun klasörüne çıkartın — `SpecialHaremClass.exe` neredeyse oraya.
-3. Dilinizin kurucusunu çalıştırın — örneğin `INSTALL_TURKISH.bat` —, `Done` yazısını bekleyin ve oyunu tamamen yeniden başlatın.
+3. Oyunu başlatın — dil seçimi ana menüde kendiliğinden açılır. Bir kutucuk seçin, onaylayın — anında uygulanır.
 
-[Python 3](https://www.python.org/downloads/) kurulu olmalı — kurulumda “Add python.exe to PATH” kutusunu işaretleyin. **Special Harem Class v0.4.6-part2c** için derlendi.
+Başka bir şey kurmanız gerekmez. **Special Harem Class v0.4.6-part2c** için derlendi.
 
 Şöyle görünmeli:
 
 ```text
 SpecialHaremClass/
 ├─ SpecialHaremClass.exe      ← oyun
-├─ INSTALL_TURKISH.bat        ┐
-├─ INSTALL_LANGUAGE.bat       │  arşivden
-├─ _tools/   _extract/        │
-└─ game/                      ┘
+├─ game/                      ┐
+├─ _extract/                  │  arşivden
+└─ README.txt                 ┘
 ```
 
 <details>
-<summary>Dili değiştirmek veya İngilizceye dönmek</summary>
+<summary>Dili sonradan değiştirmek</summary>
 <br>
 
-Başka bir `INSTALL_*.bat` çalıştırın — dili istediğiniz kadar değiştirebilirsiniz. `INSTALL_ENGLISH.bat` orijinali geri getirir, `INSTALL_LANGUAGE.bat` tüm mevcut dillerin menüsünü açar.
+Ana menüdeki mevcut dil düğmesi (sol altta) veya **L** tuşu aynı ekranı açar. Geçiş anlıktır; İngilizce de sıradan bir kutucuktur.
 
 </details>
 
@@ -71,24 +70,24 @@ Başka bir `INSTALL_*.bat` çalıştırın — dili istediğiniz kadar değişti
 <img src="../assets/h_fix.tr.png" alt="Bir şeyler ters giderse" height="48">
 
 <details>
-<summary>Kurucu FAILED diyor veya pencere anında kapanıyor</summary>
+<summary>Dil seçimi görünmüyor</summary>
 <br>
 
-Python bulunamadı. [Python 3](https://www.python.org/downloads/) kurun, kurulumda “Add python.exe to PATH” işaretleyin ve kurucuyu yeniden çalıştırın.
+Ana menüde açılır; sonrasında sol alttaki düğme veya **L** tuşu. Yoksa arşiv yanlış yere çıkarılmış demektir: arşivdeki `game/` klasörü, `SpecialHaremClass.exe` yanındaki oyun klasörüyle birleşmelidir.
 
 </details>
 <details>
 <summary>Oyun metni hâlâ İngilizce</summary>
 <br>
 
-Kurulum sırasında oyun açıktı. Oyunu tamamen kapatın, kurucuyu yeniden çalıştırın, sonra oyunu açın.
+Arşiv içeriğinin oyun klasörüne (`game/` ve `_extract/` exe'nin yanında) çıktığından emin olun ve oyunu yeniden başlatın.
 
 </details>
 <details>
 <summary>Japonca veya Korece yerine kareler</summary>
 <br>
 
-Arşiv yanlış klasöre çıkartılmış. `_tools/` ve `game/` klasörlerinin `SpecialHaremClass.exe` yanında olduğundan emin olun ve kurucuyu yeniden çalıştırın.
+Paketteki yazı tipleri `game/` içine gitmemiş. Arşivi yeniden çıkartın — oyun klasörünün içine, yanına değil.
 
 </details>
 <details>
@@ -103,7 +102,7 @@ Arşiv yanlış klasöre çıkartılmış. `_tools/` ve `game/` klasörlerinin `
 
 <img src="../assets/h_translators.tr.png" alt="Çevirmenler için" height="48">
 
-Çeviri metinleri [`mod/_extract/strings/`](../../mod/_extract/strings) içindeki düz JSON dosyalarıdır: anahtar İngilizce satır, değer çeviridir. Düzenledikten sonra `INSTALL_*.bat` dosyanızı yeniden çalıştırın; düzeltme oyuna yansır.
+Çeviri metinleri [`mod/_extract/strings/`](../../mod/_extract/strings) içindeki düz JSON dosyalarıdır: anahtar İngilizce satır, değer çeviridir. Düzenledikten sonra oyunu yeniden başlatın — düzeltme uygulanır.
 
 Pull request'ler memnuniyetle karşılanır.
 
