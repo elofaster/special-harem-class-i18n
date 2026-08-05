@@ -4,3 +4,12 @@ Thumbs.db
 __pycache__/
 releases/
 docs/download/*.zip
+
+# translation backups -- never commit
+*.bak
+*.bak_*
+*.backup
+*.old
+*.orig
+backup/
+backups/
