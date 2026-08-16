@@ -1,20 +1,3 @@
-## 💰 翻訳を支援 · 好きなゲームの翻訳を依頼
-
-この翻訳が気に入ったら、暗号資産の寄付でプロジェクトを支援できます。**20ドル以上**の寄付で**任意のゲームの翻訳**を依頼することも可能です。
-
-📧 依頼・連絡先: [novokex@gmail.com](mailto:novokex@gmail.com)
-
-| コイン | ネットワーク | アドレス |
-| :---: | :---: | :--- |
-| **USDT** | TON | `UQDweoL-JmiDeyVCxIybr9NsH-4Ojnw9zplipMRLZGafX3jd` |
-| **USDT** | TRON (TRC-20) | `TKWAByL6koBMLt6XZoasqVc2zxEtiCGxWL` |
-| **USDT** | Ethereum (ERC-20) | `0x4718619DA946Aa243bedF9D22b90930f034567b3` |
-| **USDT** | Solana | `HnzTfY39D2a1jbfS2mD1NV3SnaypW54KiGa54xbCGdJx` |
-| **USDC** | Ethereum (ERC-20) | `0x4718619DA946Aa243bedF9D22b90930f034567b3` |
-| **USDC** | Solana | `HnzTfY39D2a1jbfS2mD1NV3SnaypW54KiGa54xbCGdJx` |
-
----
-
 <div align="center">
 
 <img src="../assets/banner.png" alt="Special Harem Class — i18n" width="920">
@@ -42,6 +25,21 @@
 国旗タイルの専用画面で、即時反映・いつでも変更可能。ゲーム本体は含まれません。
 
 <a href="https://github.com/elofaster/special-harem-class-i18n/releases/latest"><img src="../assets/btn_download.ja.png" width="420" alt="最新リリースをダウンロード"></a>
+
+## 💰 翻訳を支援 · 好きなゲームの翻訳を依頼
+
+この翻訳が気に入ったら、暗号資産の寄付でプロジェクトを支援できます。**20ドル以上**の寄付で**任意のゲームの翻訳**を依頼することも可能です。
+
+📧 依頼・連絡先: [novokex@gmail.com](mailto:novokex@gmail.com)
+
+| コイン | ネットワーク | アドレス |
+| :---: | :---: | :--- |
+| **USDT** | TON | `UQDweoL-JmiDeyVCxIybr9NsH-4Ojnw9zplipMRLZGafX3jd` |
+| **USDT** | TRON (TRC-20) | `TKWAByL6koBMLt6XZoasqVc2zxEtiCGxWL` |
+| **USDT** | Ethereum (ERC-20) | `0x4718619DA946Aa243bedF9D22b90930f034567b3` |
+| **USDT** | Solana | `HnzTfY39D2a1jbfS2mD1NV3SnaypW54KiGa54xbCGdJx` |
+| **USDC** | Ethereum (ERC-20) | `0x4718619DA946Aa243bedF9D22b90930f034567b3` |
+| **USDC** | Solana | `HnzTfY39D2a1jbfS2mD1NV3SnaypW54KiGa54xbCGdJx` |
 
 <img src="../assets/shot.png" alt="ゲームのスクリーンショット" width="920">
 
