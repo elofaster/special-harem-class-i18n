@@ -26,6 +26,7 @@ juego — en una pantalla propia con mosaicos de banderas; se aplica al instante
 cambiar cuando quieras. El juego no va incluido.
 
 <a href="https://github.com/elofaster/special-harem-class-i18n/releases/latest"><img src="../assets/btn_download.es.png" width="420" alt="Descargar la última versión"></a>
+<a href="https://discord.gg/FXsWMq9Rv7"><img src="../assets/btn_discord.es.png" width="529" alt="Únete al Discord"></a>
 
 ## 💰 Apoya las traducciones · Encarga la traducción de cualquier juego
 

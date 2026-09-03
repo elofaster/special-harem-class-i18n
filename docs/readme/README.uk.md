@@ -26,6 +26,7 @@
 Сама гра до архіву не входить.
 
 <a href="https://github.com/elofaster/special-harem-class-i18n/releases/latest"><img src="../assets/btn_download.uk.png" width="420" alt="Завантажити останній реліз"></a>
+<a href="https://discord.gg/FXsWMq9Rv7"><img src="../assets/btn_discord.uk.png" width="596" alt="Наш Discord-сервер"></a>
 
 ## 💰 Підтримати переклади · Замовити переклад будь-якої гри
 

@@ -26,6 +26,7 @@ bayrak kutucuklu ayrı bir ekranda; anında uygulanır, istediğiniz an değişt
 Oyunun kendisi arşive dahil değildir.
 
 <a href="https://github.com/elofaster/special-harem-class-i18n/releases/latest"><img src="../assets/btn_download.tr.png" width="420" alt="Son sürümü indir"></a>
+<a href="https://discord.gg/FXsWMq9Rv7"><img src="../assets/btn_discord.tr.png" width="497" alt="Discord'a katıl"></a>
 
 ## 💰 Çevirilere destek ol · Herhangi bir oyunun çevirisini sipariş et
 

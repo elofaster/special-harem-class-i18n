@@ -26,6 +26,7 @@ gewählt — auf einem eigenen Bildschirm mit Flaggen-Kacheln; sie wirkt sofort 
 jederzeit ändern. Das Spiel selbst ist nicht enthalten.
 
 <a href="https://github.com/elofaster/special-harem-class-i18n/releases/latest"><img src="../assets/btn_download.de.png" width="420" alt="Neueste Version herunterladen"></a>
+<a href="https://discord.gg/FXsWMq9Rv7"><img src="../assets/btn_discord.de.png" width="491" alt="Unser Discord"></a>
 
 ## 💰 Übersetzungen unterstützen · Übersetzung eines beliebigen Spiels bestellen
 

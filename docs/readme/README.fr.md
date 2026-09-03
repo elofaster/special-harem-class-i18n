@@ -26,6 +26,7 @@ le jeu — sur un écran dédié avec des tuiles à drapeaux ; elle s'applique i
 change à tout moment. Le jeu lui-même n'est pas inclus.
 
 <a href="https://github.com/elofaster/special-harem-class-i18n/releases/latest"><img src="../assets/btn_download.fr.png" width="420" alt="Télécharger la dernière version"></a>
+<a href="https://discord.gg/FXsWMq9Rv7"><img src="../assets/btn_discord.fr.png" width="558" alt="Rejoins le Discord"></a>
 
 ## 💰 Soutenir les traductions · Commander la traduction de n'importe quel jeu
 

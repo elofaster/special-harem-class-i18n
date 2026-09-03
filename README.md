@@ -26,6 +26,7 @@ in the game — on a separate screen with flag tiles; it applies instantly and c
 anytime. The game itself is not included.
 
 <a href="https://github.com/elofaster/special-harem-class-i18n/releases/latest"><img src="docs/assets/btn_download.en.png" width="420" alt="Download latest release"></a>
+<a href="https://discord.gg/FXsWMq9Rv7"><img src="docs/assets/btn_discord.en.png" width="533" alt="Join our Discord"></a>
 
 ## 💰 Support the translations · Order a translation of any game
 

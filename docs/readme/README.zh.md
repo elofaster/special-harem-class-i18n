@@ -25,6 +25,7 @@
 独立的旗帜方块界面；立即生效，随时可换。游戏本体不包含在内。
 
 <a href="https://github.com/elofaster/special-harem-class-i18n/releases/latest"><img src="../assets/btn_download.zh.png" width="420" alt="下载最新版本"></a>
+<a href="https://discord.gg/FXsWMq9Rv7"><img src="../assets/btn_discord.zh.png" width="524" alt="加入我们的 Discord"></a>
 
 ## 💰 支持翻译 · 定制任意游戏的翻译
 

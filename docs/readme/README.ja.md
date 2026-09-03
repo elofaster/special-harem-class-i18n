@@ -25,6 +25,7 @@
 国旗タイルの専用画面で、即時反映・いつでも変更可能。ゲーム本体は含まれません。
 
 <a href="https://github.com/elofaster/special-harem-class-i18n/releases/latest"><img src="../assets/btn_download.ja.png" width="420" alt="最新リリースをダウンロード"></a>
+<a href="https://discord.gg/FXsWMq9Rv7"><img src="../assets/btn_discord.ja.png" width="464" alt="Discord に参加"></a>
 
 ## 💰 翻訳を支援 · 好きなゲームの翻訳を依頼
 

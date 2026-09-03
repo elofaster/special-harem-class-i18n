@@ -26,6 +26,7 @@
 게임 본체는 포함되지 않습니다.
 
 <a href="https://github.com/elofaster/special-harem-class-i18n/releases/latest"><img src="../assets/btn_download.ko.png" width="420" alt="최신 릴리스 다운로드"></a>
+<a href="https://discord.gg/FXsWMq9Rv7"><img src="../assets/btn_discord.ko.png" width="485" alt="Discord 참여하기"></a>
 
 ## 💰 번역 후원 · 원하는 게임 번역 의뢰
 
